@@ -8,7 +8,7 @@
 
 新建会议可选择场景：例会以 TODO 和成员间未对齐事项为先，技术会议以焦点复盘为先。导入录音先转录、匹配说话人，确认后才生成纪要；讨论脉络仅用于实时会议。默认模型为 OpenCode Go 的 `deepseek-v4.1-flash`。
 
-[快速开始](#快速开始) · [功能预览](#功能预览) · [选择录入方式](#实时转录与导入录音怎么选) · [上手指南](docs/GETTING_STARTED.md) · [参与贡献](CONTRIBUTING.md) · [Apache-2.0](LICENSE)
+[快速开始](#快速开始) · [功能预览](#功能预览) · [选择录入方式](#实时转录与导入录音怎么选) · [上手指南](docs/GETTING_STARTED.md) · [参与贡献](CONTRIBUTING.md) · [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
 
 ## 能做什么
 
@@ -168,6 +168,6 @@ docs/      使用说明、设计约定与图片
 
 ## 许可证与致谢
 
-本项目采用 [Apache License 2.0](LICENSE)。代码来源说明见 [NOTICE.md](NOTICE.md)。
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（[MITNC-1.0](https://github.com/the-shop/mitnc)）。代码来源说明见 [NOTICE.md](NOTICE.md)。
 
 主题持续组织的思路借鉴 [Stanford Co-STORM](https://github.com/stanford-oval/storm)；音频处理与火山引擎协议适配参考、改编自 [interview-workbench](https://github.com/snowshadow/interview-workbench)。

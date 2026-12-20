@@ -2,7 +2,7 @@
   "name": "conference-workbench",
   "version": "0.1.2",
   "private": true,
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "本地优先的会议录音、动态主题与 AI 讨论工作台",
   "engines": {
